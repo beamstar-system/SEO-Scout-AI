@@ -1,0 +1,5 @@
+{
+  "name": "SEO Scout AI",
+  "description": "A lead generation system that uses Gemini AI and Google Search to find businesses in specific niches, analyze their SEO gaps, and generate personalized outreach campaigns.",
+  "requestFramePermissions": []
+}
